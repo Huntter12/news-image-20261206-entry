@@ -1,134 +1,144 @@
-# Sunday 6 December 2026 — verified stories
+# Sunday 6 December 2026 — verified stories (v2)
 
-Researched 06:00–07:30 UTC, 6 Dec 2026 (07:00–07:30 WIB). Every story below was
-reported on 4–6 December 2026 by the named source; facts are as reported, claims
-are labelled CLAIM / as reported. Nothing here is invented. Events are dated by
-the press cycle of Sunday 6 December 2026 (in some time zones the events fell on
-5 December; the competition counts events that happened OR were first reported on
-6 December in any time zone).
+Researched 15:05–15:20 WIB, 6 Dec 2026. Every story below happened, was
+first reported, or is scheduled on Sunday 6 December 2026 (in some time
+zone), by the named source; facts are as reported, claims are labelled
+CLAIM / as reported. Nothing here is invented. The three big stories of
+4–5 December that led v1 (Fort Hood, Reko Diq, Fujian tunnel) are NOT
+news here — they are named only in the EXCLUDED section / DATE CHECK.
 
-## LEADS (3 — all RESOLVED outcomes)
+## LEADS (4 — Sunday's four)
 
-1. FORT HOOD, USA — RESOLVED. Former US Army Maj. Nidal Hasan, 56, executed by a
-   14-soldier firing squad at Fort Hood, Texas, 1:17 p.m. CST Saturday; first US
-   military firing squad since WWII (1945). He killed 13 people in the 2009
-   shooting. Supreme Court rejected his last appeal hours earlier.
-   Sources: AP, CNN, Wall Street Journal, Army Times, USA Today.
-2. REKO DIQ, PAKISTAN — RESOLVED. Balochistan Liberation Front gunmen stormed the
-   Barrick copper-gold mine camp, seized ~30 hostages. Eight hostages executed
-   (1 Australian, 2 South African, 5 Pakistani); all 7 gunmen killed; the rest
-   rescued; 14 wounded; mine operations suspended.
-   Sources: CNN, AP, Reuters, The Times.
-3. FUJIAN, CHINA — RESOLVED. A truck tyre fire in the 2.4 km Jikeng tunnel on the
-   Shenyang-Haikou Expressway killed 26 people, all of them passengers on the bus
-   trapped behind the truck; 10 injured; 5 people detained; fire out by Saturday.
-   Sources: Xinhua, CCTV, AFP.
+1. STRAIT OF HORMUZ — CLAIM (IRGC). The IRGC navy said five oil tankers
+   exploded and caught fire in the eastern Strait on Saturday evening
+   after "violations" — illicit crude transfers, an unauthorised route,
+   GPS switched off. Not independently verified (AP, Al Jazeera, IRNA);
+   UKMTO reported three vessels struck in the area. No vessels named,
+   no casualties given.
+   Sources: IRNA / Al Jazeera / AP / Reuters.
+2. ISRAEL — REPORTED. Gadi Eisenkot's 28-day mandate to form a government
+   expires at midnight on Sunday 6 December; he must tell President
+   Isaac Herzog he has a government or ask for a 14-day extension. Six
+   of Bennett's MKs joined his Yashar party: 27 seats, level with
+   Likud; his bloc holds 48 of 120 seats, 61 needed. He says he will
+   put a government to a Knesset vote next week even without a majority.
+   Sources: Anadolu Agency / Al Jazeera.
+3. AZORES, PORTUGAL — CONFIRMED. Overnight rain flooded São Miguel
+   island: 13 people lightly hurt (including three firefighters), 23
+   displaced, 102 incidents recorded, cars swept through streets, Lagoa
+   hardest hit; 250 mm of rain in 24 hours at Nordeste. No deaths.
+   Sources: Al Jazeera (03:40 UTC) / Azores civil protection via RTP,
+   Lusa.
+4. THE GAMBIA — COUNTING. The marble-ballot count: 18.87% of results
+   reported by 03:00 GMT Sunday — Barrow 49.04% (35,252 votes), Darboe
+   29.81% (21,431), Bensouda 15.06% (10,824); 71,889 votes counted of
+   1,146,474 registered; the electoral commission is expected to announce
+   the official result on Sunday. One marble per voter, dropped in a drum.
+   Sources: The Alkamba Times (results table) / Wikipedia / Lone Star Post.
 
-## MID-CARDS (10)
+## MID-CARDS (10, pictured)
 
-4. STRAIT OF HORMUZ — ONGOING. A US F-16 went down Dec 4; the pilot ejected and
-   was rescued by an uncrewed drone boat (Saronic Corsair). US officials probe
-   whether it was shot down or friendly fire; Iran's military claims a missile
-   from another US F-16 did it. Cause disputed. Sources: CNN, WSJ, CENTCOM.
-5. UKRAINE — CLAIM (MI6). MI6 chief Blaise Metreweli, speaking at the Doha Forum,
-   said 600,000+ Russian troops have been killed in Ukraine, 1.6 million total
-   casualties, ~50,000 killed or wounded a month. Neither side publishes figures.
-   Sources: AP, CNN.
-6. RIYADH / YEMEN — ONGOING. Saudi defences intercepted a Houthi ballistic
-   missile aimed at Riyadh (third straight night of attacks) and drones; a Houthi
-   missile hit Farasan port pier. The Saudi-led coalition announced a "decisive
-   military response" and struck sites in Sanaa. Sources: Reuters, SPA.
-7. SPACE — REPORTED. Reuters reported (Dec 4) China tested a satellite-fired
-   projectile to intercept a missile launched from Earth in late October. Adm.
-   Samuel Paparo (US Indo-Pacific Command) called the test "brazen" on Dec 5.
-   Sources: Reuters.
-8. THE GAMBIA — COUNTING. Polls closed 5 p.m. GMT Saturday in the presidential
-   election; President Adama Barrow seeks a third term against six challengers
-   incl. Ousainou Darboe. 1.1m+ registered voters, 1,773 stations; voters drop
-   marbles into drums. Results expected Sunday. Sources: AP, Reuters.
-9. WASHINGTON — RESOLVED. Ex-national security adviser John Bolton, 78, sentenced
-   to 6 months in prison + $2.25m fine for mishandling classified information
-   (pleaded guilty July). Trump named UN Ambassador Mike Waltz White House press
-   secretary from 1 January. Sources: WSJ, Fox News, AP.
-10. NVIDIA — RESOLVED (filing). Nvidia delayed its quarterly 10-Q, disclosing
-    "material weaknesses" in financial controls; shares fell 7.8% to $138.81.
-    Board probe into CEO Jensen Huang continues. Sources: Reuters, Financial Times.
-11. SAROV, RUSSIA — RESOLVED. A fire at Russia's main nuclear weapons research
-    centre in Sarov killed 5 workers on Friday. Sources: Reuters, AP.
-12. HONG KONG — RESOLVED. A jury convicted Abby Choi's ex-husband Alex Kwong and
-    his father and brother of her murder; all three got mandatory life sentences.
-    Sources: Reuters, RTHK.
-13. BRAZIL — RESOLVED. Ex-president Jair Bolsonaro, 71, discharged from hospital
-    in Brasilia on Saturday to continue recovery at home under house arrest while
-    serving a 27-year sentence. Source: Reuters.
+5. STRAIT OF HORMUZ — REPORTED. The Pentagon is probing whether friendly
+   fire downed a US F-16 near the Strait on Dec 4; the pilot ejected and
+   was rescued by an uncrewed drone boat. Cause still disputed.
+   Sources: Jerusalem Post citing CNN / NYT / WSJ.
+6. DOHA — REPORTED. Day 2 of the 24th Doha Forum, "Redefining Global
+   Trust": 6,750 participants from 126 countries; the Amir presented the
+   Forum Award to UN chief António Guterres; the Doha Declaration on the
+   Protection of Mediation in Armed Conflicts was adopted.
+   Sources: QNA / Gulf Times.
+7. UKRAINE — REPORTED. CIA director John Ratcliffe said Vladimir Putin is
+   unlikely to consider a Ukraine deal before spring; Russia is prepared
+   to fight through winter. Sources: The Guardian.
+8. GAZA — REPORTED. The IDF and Shin Bet said they killed two Hamas
+   operatives — one in Khan Yunis, one a deputy Nukhba cell commander in
+   Gaza City. Sources: 6 Dec reports.
+9. FUJAIRAH — CONFIRMED. A tanker was hit by an unknown projectile 18
+   nautical miles east of Fujairah on Saturday and caught fire; the fire
+   was put out, crew safe. The India-flagged Desh Viraat was hit at the
+   Fujairah anchorage. Sources: UKMTO / AFP / Vanguard.
+10. ABU DHABI — TODAY. Isack Hadjar took his maiden F1 pole for tonight's
+    season finale at Yas Marina; champion Kimi Antonelli (427 pts) starts
+    beside him, Mercedes already constructors' champions.
+    Sources: Reuters / orthos.news.
+11. GENEVA — TODAY. Chess world championship game 10, Sunday 15:00 CET:
+    Gukesh, with White, must win — he trails Sindarov 5.5–3.5 after 9 of
+    14 games. Sources: Chess.com.
+12. RIYADH / YEMEN — ONGOING. Saudi defences intercepted a Houthi ballistic
+    missile aimed at Riyadh, the third straight night of attacks; the
+    Saudi-led coalition struck sites in Sanaa and vowed a "decisive
+    military response". Sources: Reuters / SPA.
+13. SPACE — CONFIRMED. ESA released half of Gaia's 11-year dataset: a map
+    of about 2 billion stars, with a trove of discoveries.
+    Sources: ESA via 6 Dec digest.
+14. BEIRUT — REPORTED. Hezbollah protests: more than 80 security personnel
+    hurt; Hezbollah vows to continue. Sources: Israel National News via
+    Apprised digest.
 
-## BRIEFS (19)
+## BRIEFS (16)
 
-14. G20 — Trump said Putin is unlikely to attend the G20 summit in Florida,
-    14–15 Dec; Russia to be represented by FM Sergey Lavrov. (Reuters, 4 Dec)
-15. WASHINGTON — Democrats seek leverage over the Iran war in shutdown talks.
-    (5 Dec)
-16. CALIFORNIA — Trump signed an order renaming San Bernardino National Forest
-    the John Wayne National Forest and Santiago Peak John Wayne Peak, days after
-    Orange County stripped Wayne's name from its airport. (CNN, WSJ, AP, 4 Dec)
-17. NEW YORK — Luigi Mangione's lawyers asked for a 25-year maximum sentence.
-    (5 Dec)
-18. ATHENS — Greece's tax website was briefly taken offline by a cyber-attack.
-    (5 Dec)
-19. BEIRUT — Hezbollah says it is launching a political movement to defend its
-    existence. (5 Dec)
-20. GENEVA — A UN report says Israel and Hezbollah may have committed war crimes
-    in the Lebanon conflict. (5 Dec)
-21. VATICAN — A Vatican report says nuns and friars were abused by superiors.
-    (5 Dec)
-22. AI — Jaan Tallinn, early DeepMind backer, told the BBC that AI needs swift,
-    coordinated government action. (BBC, 5 Dec)
-23. SINGAPORE — Australia and Singapore agreed to cooperate on AI testing and
-    cross-border data flows. (5 Dec)
-24. SYDNEY — Heatwave hit 41°C; airspace curbs around Bondi Beach run today,
-    3–10:30 p.m. local. (4–6 Dec)
-25. MELBOURNE — Monash IVF confirmed patient data was stolen in a cyber attack.
-    (4 Dec)
-26. AUSTRALIA — Woolworths' Everyday Rewards program was hacked, exposing the
-    details of 14 million Australians. (4 Dec)
-27. INDIA — PM Modi attends the police chiefs' conference in Tirupati; KL Rahul
-    named India's ODI vice-captain for the Sri Lanka series. (6 Dec)
-28. UNESCO — Henna recognised as Intangible Cultural Heritage, taking India's
-    total to 17. (6 Dec)
-29. CHESS — World champion Gukesh drew game 8 against Javokhir Sindarov at the
-    World Chess Championship. (5 Dec)
-30. CRICKET — Sydney Sixers won their third WBBL title, beating Perth Scorchers
-    by one wicket in a last-over finish. (5 Dec)
-31. FOOTBALL — Manchester United beat Coventry City 3–1; a fan protest delayed
-    kick-off 95 minutes; Pochettino's first league win in charge. (Reuters, 5 Dec)
-32. BALI — Indonesia showcased a $194-billion investment pipeline at the inaugural
-    New Asia Forum. (6 Dec)
+15. SYDNEY — Heatwave hit 41°C; airspace curbs around Bondi Beach run
+    today, 3–10:30 p.m. local. (6 Dec)
+16. INDIA — PM Modi attends the police chiefs' conference in Tirupati;
+    KL Rahul named India's ODI vice-captain for the Sri Lanka series.
+    (6 Dec)
+17. UNESCO — Henna recognised as Intangible Cultural Heritage, taking
+    India's total to 17. (6 Dec)
+18. BALI — Indonesia showcased a $194-billion investment pipeline at the
+    inaugural New Asia Forum. (6 Dec)
+19. WASHINGTON — Trump gave a posthumous pardon to jazz icon Billie
+    Holiday for a 1947 narcotics conviction. (6 Dec digest)
+20. CRIMEA — CLAIM. Pro-Ukrainian partisans (Atesh) claim they cut power
+    to a Russian military base in Perevalne, near Simferopol, overnight.
+    (Kyiv Independent, 6 Dec)
+21. DOHA — Iran's foreign minister Araghchi hinted at a possible shift in
+    Iran's nuclear doctrine and defended the crackdown on last winter's
+    protests, saying Iran would do so again if needed. (6 Dec reports)
+22. THE HAGUE — A witness told the ICC that ex-president Duterte
+    controlled Davao police amid the killings. (6 Dec digest)
+23. FOOTBALL — Chelsea beat 10-man Liverpool 3-0. (6 Dec digest)
+24. US FOOTBALL — No. 10 Indiana beat No. 15 UCLA 31-21 to win the Big
+    Ten title and earn a playoff berth. (6 Dec)
+25. NEW YORK — Chef Liang Jie Cai, 42, died after a subway attack; a
+    12-year-old was charged. A march for him was held in Brooklyn.
+    (6 Dec digest)
+26. LOS ANGELES — Roscoe's House of Chicken and Waffles paused its
+    Southern California operations. (AP, 6 Dec)
+27. NEW YORK — Pioneer Works apologised and cancelled its Press Play
+    literary festival after a boycott over its sponsor. (6 Dec digest)
+28. PYONGYANG — Rodong Sinmun said Kim Jong Un's state visit to China was
+    a historic step that strengthened strategic cooperation. (TASS, 6 Dec)
+29. WASHINGTON — CIA chief Ratcliffe said Iran will have no oil revenue by
+    month's end and that Trump is exercising "strategic patience".
+    (NBC News via 6 Dec digest)
+30. GAZA — Winter storms flooded Gaza's tent camps again this week.
+    (6 Dec digest)
 
 ## NUMBERS STRIP (human numbers first)
 
-- 600,000+ Russian troops killed in Ukraine, MI6 says
-- 26 killed in the China tunnel fire
-- 8 hostages executed at the Pakistan mine
-- 1.1m voters in Gambia's marble ballot
-- 5 killed in the Sarov nuclear centre fire
+- 5 tankers ablaze, Iran claims
+- 49.0% Barrow leads Gambia count
+- 13 hurt, 23 displaced in Azores floods
+- 27–27 Yashar level with Likud
+- 2bn stars in ESA's Gaia map
 
-## TIMELINE (Dec 5–6)
+## TIMELINE (Sunday in UTC)
 
-- Fri 23:50 — Fujian tunnel fire starts (local)
-- Sat 08:00 — Gambia polls open
-- Sat 13:17 — Hasan executed, Fort Hood (CST)
-- Sat 17:00 — Gambia polls close (GMT)
-- Sat night — Saudi coalition launches "decisive response"
+- 03:00 — Gambia count: Barrow 49.0%, 18.9% in
+- 03:40 — Azores floods reported
+- 13:00 — F1 finale lights out, Abu Dhabi (17:00 GST)
+- 14:00 — Chess game 10: Gukesh must win
+- 21:59 — Eisenkot deadline — midnight in Israel
 
 ## EXCLUDED (other days — named in the DATE CHECK footer, NOT shown as news)
 
-- Nepal flood toll declared (3 Dec) — Reuters
-- Cuba leaflet plane over Havana (2 Dec)
-- Estonia closes border with Russia (30 Nov)
-- Ecuador El Nino rains kill 34 (30 Nov)
+- Fort Hood firing-squad execution (Sat 5 Dec) — AP / CNN / WSJ
+- Reko Diq mine attack, 8 hostages killed (Sat 5 Dec) — CNN / AP / Reuters
+- China Jikeng tunnel fire, 26 dead (Fri 4 Dec night) — Xinhua / CCTV / AFP
+- Sarov nuclear-centre fire, 5 killed (Fri 4 Dec) — Reuters / AP
 
-## REGIONS (12+)
+## REGIONS (10+)
 
-USA, Pakistan, China, Middle East (Saudi/Yemen), Ukraine/Russia, Iran/Hormuz,
-West Africa (Gambia), Hong Kong, Brazil, Australia, India, Europe (Greece, UK),
-Latin America, South-East Asia (Singapore, Indonesia), Vatican/UN.
+Middle East (Hormuz, Israel, Gaza, Lebanon, Yemen, Doha, Fujairah),
+Europe (Azores/Portugal, Geneva), Africa (Gambia), Asia (India,
+Indonesia, Korea), North America (USA), Oceania (Australia), Space.

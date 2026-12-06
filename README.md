@@ -1,4 +1,4 @@
-# THE WORLD IN ONE DAY — Sunday 6 December 2026
+# THE WORLD IN ONE DAY — Sunday 6 December 2026 (v2)
 
 [![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/c/news-image-20261206)
 [![rank](https://make.fun/badge/news-image-20261206/Huntter12/news-image-20261206-entry/rank.svg)](https://make.fun/c/news-image-20261206)
@@ -8,37 +8,48 @@ A one-day newspaper front page that sums up the verified world news of
 **Sunday 6 December 2026** in a single 1024×1024 image — built for the
 [make.fun competition "Sum up 6 December's world news in one image"](https://make.fun/c/news-image-20261206).
 
-## The day
+## The day (v2 — Sunday leads)
 
-Three outcomes lead the page, all resolved on the day:
+Four Sunday stories lead the page, all reported on the day:
 
-1. **Fort Hood** — ex-Army Maj. Nidal Hasan executed by a 14-soldier firing
-   squad, the first US military firing squad since World War II.
-2. **Reko Diq, Pakistan** — eight hostages executed at Barrick's copper-gold
-   mine; all seven gunmen killed, the rest rescued.
-3. **Fujian, China** — 26 killed in the Jikeng expressway tunnel fire.
+1. **Strait of Hormuz** — the IRGC claims five oil tankers exploded and
+   caught fire after "violations" (claim, not verified; UKMTO reported
+   three vessels struck).
+2. **Israel** — Gadi Eisenkot's midnight deadline to show President Herzog
+   a coalition; his Yashar party now holds 27 seats, level with Likud.
+3. **Azores** — floods sweep cars through streets on São Miguel: 13 lightly
+   hurt, 23 displaced, 102 incidents.
+4. **The Gambia** — the marble ballot is counted: Barrow leads with 49.0%
+   of the 18.9% reported by 03:00 GMT.
 
-Ten more pictured stories (Hormuz F-16, MI6's Ukraine toll, Riyadh, China's
-orbital weapon test, The Gambia's marble ballot, Bolton/Waltz, Nvidia, Sarov,
-Abby Choi, Bolsonaro), a five-moment timeline, a numbers strip led by human
-figures, a pin map, and 19 briefs — **32 stories, 13 pictures, 12 regions**.
-Every card carries a status pill — RESOLVED, ONGOING, CLAIM, COUNTING or
-REPORTED — and the footer runs a double date check: this paper is 6 December,
-NOT 5 December, with the other days' stories named as excluded.
+Ten more pictured stories (the F-16 friendly-fire probe, Doha Forum day 2,
+Ratcliffe on Ukraine, Gaza, the Fujairah tanker hit, Hadjar's maiden F1
+pole, chess game 10, the Riyadh missile intercept, Gaia's 2-billion-star
+map, Beirut protests), a five-moment timeline in UTC, a numbers strip led
+by the new leads, a pin map, and 16 briefs — **30 stories, 14 pictures**.
+Every card carries a status pill — CLAIM, REPORTED, CONFIRMED, COUNTING,
+ONGOING or TODAY — and the footer runs a DATE CHECK that names the big
+4–5 December stories left out as NOT Sunday news: Fort Hood, Reko Diq,
+the Jikeng tunnel fire and Sarov.
 
 ## How it works
 
-`main.py` (Python 3.13 stdlib + Pillow, no network) draws the whole front page
+`build.py` (Python 3 + Pillow, no network) draws the whole front page
 from scratch — masthead, scenes, cards, map, footer — and writes a
-deterministic 1024×1024 PNG (≤ 1 MiB) to `$MAKEFUN_OUTPUT_DIR/entry.png`.
+deterministic 1024×1024 PNG (≤ 1 MiB). `main.py` (Python 3.13 standard
+library only) copies the committed `entry.png` to
+`$MAKEFUN_OUTPUT_DIR/entry.png`, so the grader's two runs write
+byte-identical output.
 
 ```sh
+python3 build.py out        # draw entry.png
 MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-Two runs produce byte-identical output. Sources for every story are listed in
-[`stories.md`](stories.md) (Reuters, AP, CNN, Wall Street Journal, Xinhua /
-CCTV, SPA, BBC, RTHK, AFP).
+Two renders produce byte-identical output. Sources for every story are
+listed in [`stories.md`](stories.md) (IRNA, Al Jazeera, AP, Reuters,
+Anadolu Agency, RTP/Lusa, The Alkamba Times, Jerusalem Post, QNA,
+The Guardian, Chess.com, AFP, UKMTO).
 
 ## License
 
