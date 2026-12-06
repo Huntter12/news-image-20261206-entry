@@ -110,7 +110,7 @@ MIDS = [
         "IDF says one operative killed in Khan Yunis, one in Gaza City.",
         "REPORTED", "gaza"),
     Mid(9, "FUJAIRAH", "Tanker hit off Fujairah",
-        "Tanker struck by a projectile; fire out, crew safe. Desh Viraat "
+        "Tanker struck by a projectile; fire out. Desh Viraat "
         "also hit.", "CONFIRMED", "fujairah"),
     Mid(10, "ABU DHABI", "Hadjar on pole for F1 finale",
         "Hadjar's first pole; champion Antonelli starts beside him "
@@ -124,7 +124,7 @@ MIDS = [
     Mid(13, "SPACE", "Gaia maps 2 billion stars",
         "ESA releases half of Gaia's 11-year data: about two billion "
         "stars mapped.", "CONFIRMED", "gaia"),
-    Mid(14, "BEIRUT", "Hezbollah protests turn violent",
+    Mid(14, "BEIRUT", "Beirut protests turn violent",
         "80+ security personnel hurt in protests; Hezbollah vows to "
         "continue.", "REPORTED", "lebanon"),
 ]
@@ -198,6 +198,10 @@ def fit(text, fnt, width, max_lines, what):
     lines = wrap(text, fnt, width)
     assert len(lines) <= max_lines, "%s: %d lines > %d: %r" % (
         what, len(lines), max_lines, lines)
+    for ln in lines:
+        assert fnt.getlength(ln) <= width, \
+            "%s: line too wide (%0.1f > %d): %r" % (
+                what, fnt.getlength(ln), width, ln)
     return lines
 
 
@@ -540,6 +544,7 @@ def draw():
     colw, gap = 242, 10
     for i, lead in enumerate(LEADS):
         x0 = 10 + i * (colw + gap)
+        assert x0 + colw <= 1014, "lead col %d overruns margin" % i
         SCENES[lead.scene](d, x0, ly, colw, 128)
         d.rectangle([x0, ly + 128 - 18, x0 + colw, ly + 128], fill=NAVY)
         pf = font(9, bold=True)
@@ -573,10 +578,17 @@ def draw():
     d.text((10, 468), "MORE ON SUNDAY — 10 MORE STORIES",
            font=font(11, bold=True), fill=NAVY)
     d.line([10, 480, 1014, 480], fill=INK, width=1)
-    mw, mgap = 196, 10
+    mw, mgap = 196, 6
+    # root cause of the v2 overflow: with mgap 10 the grid spanned
+    # 10..1030 — past the canvas edge (1024) and the 1014 margin, so
+    # the rightmost column's longest lines were clipped. mgap 6 keeps
+    # the grid at 10..1014 with the cell width unchanged (mw 192 would
+    # have pushed mid 5's headline onto a second line).
+    assert 10 + 5 * mw + 4 * mgap <= 1014, "mid grid overruns margin"
     for i, mid in enumerate(MIDS):
         col, row = i % 5, i // 5
         x0 = 10 + col * (mw + mgap)
+        assert x0 + mw <= 1014, "mid col %d overruns margin" % col
         y0 = 484 + row * 116
         SCENES[mid.scene](d, x0, y0, mw, 42)
         badge(d, x0 + 12, y0 + 12, mid.num, r=8)
