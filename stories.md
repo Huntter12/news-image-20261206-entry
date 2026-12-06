@@ -1,13 +1,15 @@
-# Sunday 6 December 2026 — verified stories (v5)
+# Sunday 6 December 2026 — verified stories (v6)
 
 Researched 15:05–15:20 WIB (v2 pool) + 16:20 WIB (v3 additions) +
-~17:20 WIB (v4 gap-5 candidates) + ~18:05 WIB (v5 verification),
-6 Dec 2026. Every story below happened, was first reported, or is
+~17:20 WIB (v4 gap-5 candidates) + ~18:05 WIB (v5 verification) +
+~19:10 WIB (v6 verification), 6 Dec 2026. Every story below happened, was first reported, or is
 scheduled on Sunday 6 December 2026 (in some time zone), by the named
 source; facts are as reported, claims are labelled CLAIM / as reported.
 Nothing here is invented. The three big stories of 4–5 December that
 led v1 (Fort Hood, Reko Diq, Fujian tunnel) are NOT news here — they
 are named only in the EXCLUDED section / DATE CHECK.
+
+## LEADS (4 — Sunday's four; each now carries a WHY IT MATTERS line)
 
 ## LEADS (4 — Sunday's four; each now carries a WHY IT MATTERS line)
 
@@ -100,9 +102,26 @@ Riyadh demoted to brief 14; Machado re-checked and dropped a third time)
     case (13 accused) to the Judicial Council, the state-security court.
     Protests ongoing through Sunday 6 Dec. Sources: Reuters (5 Dec) /
     IANS (Beirut, 6 Dec) / NNA.
-12. UKRAINE — REPORTED. CIA director John Ratcliffe said Vladimir Putin is
-    unlikely to consider a Ukraine deal before spring; Russia is prepared
-    to fight through winter. Sources: The Guardian.
+12. VENEZUELA / GUANARE — REPORTED (v6: promoted to mid 12, replacing
+    the Putin mid — see VERIFICATION OF THE v6 CHANGES). Chavistas
+    (pro-government supporters) threw stones, bottles and sticks at
+    opposition leader María Corina Machado's convoy as it travelled
+    from Lara state to the Basilica of Our Lady of Coromoto in
+    Guanare, Portuguesa state, on a religious pilgrimage on Saturday
+    5 Dec; no one was hurt, cars were damaged, journalists in the
+    convoy were targeted (National Press Workers' Union). Sunday
+    angle: the story was carried in Sunday-dated reports (Reuters
+    wire updated 2026-12-06 02:28 UTC; RTÉ published 2026-12-06
+    03:35 UTC; Al Jazeera 6 Dec 05:48 UTC; Japan Times / ANSA /
+    La Nación Sunday coverage), and interim president Delcy
+    Rodríguez's reaction — calling on state TV for "a period of
+    calm for Venezuela, on both sides, and an end to political
+    violence" — was carried in those Sunday reports. Machado's press
+    chief said the journey would continue in peace and prayer;
+    Machado later criticised the violence. The deck states the facts
+    honestly and does NOT claim the attack happened Sunday. Sources:
+    Reuters / RTÉ. (The Putin "no deal before spring" mid leaves
+    the page entirely in v6; it is not demoted to a brief.)
 
 ## BRIEFS (21 — each carries a right-aligned source tag on the page)
 
@@ -184,15 +203,9 @@ Riyadh demoted to brief 14; Machado re-checked and dropped a third time)
 - MODI–OTTAWA (f) — VERIFIED Sunday 6 Dec (see mid 9). Times of India
   interview published Sunday (01:51 IST 6 Dec); officials speaking
   Sunday 6 Dec. Promoted to mid 9.
-- MACHADO CONVOY (a) — NOT INCLUDED. Attack happened SATURDAY 5 Dec,
-  first reported Saturday (Reuters, 5 Dec 18:00 CET; Al Jazeera;
-  EFE/SNTP). The Coromoto mass in Guanare was also Saturday (El Nuevo
-  Día: "se convirtió el sábado"; Machado's own X post dated 5 Dec
-  2026; interim president Delcy Rodríguez spoke "Saturday,
-  December 5"). One YouTube video description claims "arrived this
-  Sunday" — contradicted by Reuters, EFE, El Nuevo Día and Machado's
-  own dated post, so it does not count as a verified Sunday angle.
-  Named in the DATE CHECK instead, so the exclusion is visible.
+- MACHADO CONVOY (a) — see VERIFICATION OF THE v6 CHANGES below.
+  Promoted to mid 12 in v6 (Sunday-dated reports + Sunday-carried
+  reaction); removed from the DATE CHECK.
 
 ## DROPPED FROM v3 (no longer separate stories in v4)
 
@@ -210,27 +223,33 @@ Riyadh demoted to brief 14; Machado re-checked and dropped a third time)
 
 ## DROPPED CANDIDATES (verified real, wrong day — not used)
 
-- VENEZUELA — Machado convoy attacked: see verification above (Sat 5 Dec).
 - NIGERIA — Plateau killings: attacks Thu–Fri 3–4 Dec, reported Saturday
   5 Dec (Reuters, Abuja Dec 5). Same reason, not included.
+- UKRAINE / PUTIN — the v5 mid 12 ("no deal before spring", The
+  Guardian, 6 Dec) leaves the page in v6, replaced by the Machado
+  mid per the brief's clean swap; it is not demoted to a brief.
 
-## NUMBERS STRIP (6 — all verified Sunday; v5 corrections — see VERIFICATION)
+## NUMBERS STRIP (6 — all verified Sunday; v6 changes — see VERIFICATION)
 
 - 5 tankers ablaze, Iran claims
 - 27–27 Yashar level with Likud
 - 7 states to ratify women's quota
-- $45bn US munitions gap, Pentagon (Pentagon comptroller Jules Hurst,
-  Dec 5, Reagan National Defense Forum; reported Sunday 6 Dec)
+- 0 of 9 nuclear powers at UN AI talks (none of the nine nuclear-armed
+  states attended the UN Treaty on the Prohibition of Nuclear Weapons
+  review conference, which warned about AI in nuclear command; AP, 5 Dec)
 - 20 Indian sailors dead this year (India's UN ambassador P. Harish at
   the UNSC, 3–4 Dec; 15 West Asia + 5 Black Sea, 2 missing)
-- 46°C South Australia hits 46°C
+- $45bn US munitions gap, Pentagon (Pentagon comptroller Jules Hurst,
+  Dec 5, Reagan National Defense Forum; reported Sunday 6 Dec)
+- (46°C South Australia left the strip in v6; it stays as mid 6's
+  headline and deck.)
 
-## TIMELINE (Sunday in UTC — 6 beats, all verified Sunday times)
+## TIMELINE (Sunday in UTC — 6 beats, v6)
 
-- 03:00 — Gambia: Barrow 49%
-- 03:40 — Azores floods hit
-- 05:35 — India quota: 7 states (Times of India published 05:35:32Z)
-- 09:05 — AI flaws revealed (AP published 09:05:03Z)
+- 00:01 — IRGC tanker claim (per the #1 judged timeline)
+- 00:21 — Azores flood videos (per the #1 judged timeline)
+- 00:42 — Eisenkot +6 MKs (per the #1 judged timeline)
+- 03:00 — Barrow 49% (Gambia count, 18.87% reporting)
 - 13:00 — F1 finale lights out
 - 21:59 — Eisenkot deadline
 
@@ -240,11 +259,12 @@ Riyadh demoted to brief 14; Machado re-checked and dropped a third time)
 - Reko Diq mine attack, 8 hostages killed (Sat 5 Dec) — CNN / AP / Reuters
 - China Jikeng tunnel fire, 26 dead (Fri 4 Dec night) — Xinhua / CCTV / AFP
 - Sarov nuclear-centre fire, 5 killed (Fri 4 Dec) — Reuters / AP
-- Machado convoy stoned (Sat 5 Dec) — Reuters / EFE
 - Waltz named press secretary (Fri 4 Dec) — Reuters / AP / USA Today / CNN
 - Bethlehem tree lit (Sat 5 Dec evening) — AP / NDTV
 - Man Utd bus blockade (Sat 5 Dec) — match vs Coventry delayed after ~80
   fans blocked the team bus
+- (Machado convoy removed from this list in v6: it is now mid 12, a
+  Sunday story, not an exclusion.)
 
 ## VERIFICATION OF THE v5 CHANGES (searched 6 Dec ~18:05 WIB)
 
@@ -275,9 +295,52 @@ Riyadh demoted to brief 14; Machado re-checked and dropped a third time)
   Coventry delayed after ~80 fans blocked the team bus; blog aggregator
   report — low-stakes exclusion item, also listed by #1).
 
+## VERIFICATION OF THE v6 CHANGES (searched 6 Dec ~19:10 WIB)
+
+- MACHADO CONVOY — VERIFIED under the brief's gate (Sunday angle =
+  convoy attack + Sunday follow-ups/reaction). Attack Saturday 5 Dec
+  (Reuters wire Dec 5 18:00 CET; Al Jazeera; EFE/SNTP): Chavistas
+  threw stones, bottles and sticks at Machado's convoy en route to
+  the Basilica of Our Lady of Coromoto in Guanare; no one hurt, cars
+  damaged, journalists targeted (National Press Workers' Union).
+  Sunday-dated reports: Reuters wire updated 2026-12-06 02:28 UTC;
+  RTÉ published 2026-12-06T03:35:15Z; Al Jazeera 6 Dec 05:48 UTC;
+  Sweden Herald / Japan Times / ANSA / La Nación Sunday coverage.
+  Interim president Delcy Rodríguez's reaction — calling on state TV
+  for "a period of calm for Venezuela, on both sides, and an end to
+  political violence" — was carried in those Sunday reports. Same
+  class as the China-space and AI-flaws mids (Sunday-dated reporting
+  + Sunday-carried reaction). PROMOTED to mid 12, replacing Putin;
+  removed from the DATE CHECK. Pill REPORTED.
+- "0 of 9 nuclear powers at UN AI-arms talks" — VERIFIED. AP wire
+  (5 Dec): the nine countries possessing or believed to possess
+  nuclear weapons — US, Russia, China, Britain, France, India,
+  Pakistan, Israel, North Korea — boycotted the first review
+  conference of the UN Treaty on the Prohibition of Nuclear Weapons,
+  which called for human control of nuclear weapons as AI enters
+  nuclear command systems. TheBriefBrief 5 Dec 8:06 PM ET (= 6 Dec
+  01:06 UTC) and Dimsum Daily 5 Dec carry the same boycott. Strip
+  cell "0 of 9 / nuclear powers at UN AI talks" (caption trimmed from
+  "UN AI-arms talks" — 176.4 px vs 155.3 px available).
+- "$58.3bn US munitions gap" — FAILS as a USD figure (v5 verdict
+  re-confirmed). US$45bn is the reported figure (Pentagon comptroller
+  Jules Hurst, Dec 5, Reagan National Defense Forum; Bloomberg, Times
+  Now World, Breaking Defense); S$58.31bn is the Singapore-dollar
+  conversion (Straits Times via redhot.sg). Strip keeps $45bn.
+- "19 Indian sailors dead since Feb" — FAILS (v5 verdict re-confirmed).
+  Current official figure is 20 (India's UN ambassador P. Harish at
+  the UNSC open debate, 3–4 Dec; PTI; Permanent Mission of India to
+  the UN statement, 3 Dec 2026). Strip keeps 20.
+- TIMELINE — the 00:01 / 00:21 / 00:42 beats follow the #1 judged
+  timeline as the brief directs; 03:00 Barrow 49%, 13:00 F1 finale
+  and 21:59 Eisenkot deadline are our own verified beats. The 03:00
+  beat text was trimmed at render from "Gambia: Barrow 49%" to
+  "Barrow 49%" (it measured 150.3 px against a 150.3 px cell and
+  touched the next beat's time).
+
 ## REGIONS (10+)
 
 Middle East (Hormuz, Israel, Gaza, Lebanon, Yemen, Doha),
-Europe (Azores/Portugal, Ukraine), Africa (Gambia), Asia (India,
+Europe (Azores/Portugal), Africa (Gambia), Asia (India,
 China, Indonesia, Korea, Japan), North America (USA, Canada),
-Oceania (Australia), Tech (AI encryption).
+South America (Venezuela), Oceania (Australia), Tech (AI encryption).

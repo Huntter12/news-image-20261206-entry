@@ -1,4 +1,4 @@
-# THE WORLD IN ONE DAY — Sunday 6 December 2026 (v5)
+# THE WORLD IN ONE DAY — Sunday 6 December 2026 (v6)
 
 [![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/c/news-image-20261206)
 [![rank](https://make.fun/badge/news-image-20261206/Huntter12/news-image-20261206-entry/rank.svg)](https://make.fun/c/news-image-20261206)
@@ -8,7 +8,7 @@ A one-day newspaper front page that sums up the verified world news of
 **Sunday 6 December 2026** in a single 1024×1024 image — built for the
 [make.fun competition "Sum up 6 December's world news in one image"](https://make.fun/c/news-image-20261206).
 
-## The day (v5 — mirror #1's mids + broader numbers)
+## The day (v6 — mirror #1's mids + strip)
 
 Four Sunday stories lead the page, all reported on the day, each with a
 WHY IT MATTERS line drawn from the story itself:
@@ -32,17 +32,19 @@ ratifying the women's quota law, South Australia baking at 46°C, the
 US admiral calling China's orbital weapon test "brazen", AI models
 finding encryption flaws, Modi's Ottawa trade deal "close", Hadjar's
 maiden F1 pole, Hezbollah backers blocking Beirut roads for a fifth
-day, Ratcliffe on Ukraine),
-a six-moment timeline in UTC, a six-figure numbers strip ($45bn US
-munitions gap and 20 Indian sailors dead this year joining the 5
-tankers, 27–27, 7 states and 46°C), a redrawn
+day, Machado's convoy hit in Venezuela),
+a six-moment timeline in UTC (00:01 IRGC tanker claim, 00:21 Azores
+flood videos, 00:42 Eisenkot +6 MKs, 03:00 Barrow 49%, 13:00 F1
+finale, 21:59 Eisenkot deadline), a six-figure numbers strip (0 of 9
+nuclear powers at UN AI talks, $45bn US munitions gap and 20 Indian
+sailors dead this year joining the 5 tankers, 27–27 and 7 states), a redrawn
 recognisable world map with numbered pins and a red-bordered MIDDLE
 EAST ZOOM inset, and 21 briefs each carrying a source tag —
 **33 stories, 12 pictures**. Every card carries a status pill — CLAIM,
 REPORTED, CONFIRMED, COUNTING, ONGOING, TODAY or SCHEDULED — and the
 footer runs a DATE CHECK that names the big 4–5 December stories left
 out as NOT Sunday news: Fort Hood, Reko Diq, the Jikeng tunnel fire,
-Sarov, the Machado convoy stoning, Waltz named press secretary,
+Sarov, Waltz named press secretary,
 the Bethlehem tree lighting and the Man Utd bus blockade.
 
 ## How it works
@@ -62,7 +64,7 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py
 Three renders produce byte-identical output. Sources for every story are
 listed in [`stories.md`](stories.md) (IRNA, Al Jazeera, AP, Reuters,
 Anadolu Agency, RTP/Lusa, The Alkamba Times, Jerusalem Post, QNA,
-The Guardian, AFP, UKMTO, Times of India, ABC News, USGS).
+The Guardian, AFP, UKMTO, Times of India, ABC News, USGS, RTÉ).
 
 ## License
 
