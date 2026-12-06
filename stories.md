@@ -1,12 +1,13 @@
-# Sunday 6 December 2026 — verified stories (v3)
+# Sunday 6 December 2026 — verified stories (v4)
 
-Researched 15:05–15:20 WIB (v2 pool) + 16:20 WIB (v3 additions), 6 Dec
-2026. Every story below happened, was first reported, or is scheduled
-on Sunday 6 December 2026 (in some time zone), by the named source;
-facts are as reported, claims are labelled CLAIM / as reported.
-Nothing here is invented. The three big stories of 4–5 December that
-led v1 (Fort Hood, Reko Diq, Fujian tunnel) are NOT news here — they
-are named only in the EXCLUDED section / DATE CHECK.
+Researched 15:05–15:20 WIB (v2 pool) + 16:20 WIB (v3 additions) +
+~17:20 WIB (v4 gap-5 candidates), 6 Dec 2026. Every story below
+happened, was first reported, or is scheduled on Sunday 6 December
+2026 (in some time zone), by the named source; facts are as reported,
+claims are labelled CLAIM / as reported. Nothing here is invented.
+The three big stories of 4–5 December that led v1 (Fort Hood, Reko
+Diq, Fujian tunnel) are NOT news here — they are named only in the
+EXCLUDED section / DATE CHECK.
 
 ## LEADS (4 — Sunday's four; each now carries a WHY IT MATTERS line)
 
@@ -14,9 +15,9 @@ are named only in the EXCLUDED section / DATE CHECK.
    exploded and caught fire in the eastern Strait on Saturday evening
    after "violations" — illicit crude transfers, an unauthorised route,
    GPS switched off. Not independently verified (AP, Al Jazeera, IRNA);
-   UKMTO reported three vessels struck in the area. No vessels named,
-   no casualties given. WHY IT MATTERS: a fifth of the world's oil
-   moves through the strait.
+   UKMTO reported three vessels struck in the area. India-flagged Desh
+   Viraat hit off Fujairah. No vessels named, no casualties given.
+   WHY IT MATTERS: a fifth of the world's oil moves through the strait.
    Sources: IRNA / Al Jazeera / AP / Reuters.
 2. ISRAEL — REPORTED. Gadi Eisenkot's 28-day mandate to form a government
    expires at midnight on Sunday 6 December; he must tell President
@@ -41,119 +42,186 @@ are named only in the EXCLUDED section / DATE CHECK.
    WHY IT MATTERS: a Barrow win means 15 years in power.
    Sources: The Alkamba Times (results table) / Wikipedia / Lone Star Post.
 
-## MID-CARDS (8, pictured; v2 mids Gaza + Beirut demoted to briefs 13–14)
+## MID-CARDS (8, pictured; v4 changes — see VERIFICATION below)
 
-5. STRAIT OF HORMUZ — REPORTED. The Pentagon is probing whether friendly
-   fire downed a US F-16 near the Strait on Dec 4; the pilot ejected and
-   was rescued by an uncrewed drone boat. Cause still disputed.
-   Sources: Jerusalem Post citing CNN / NYT / WSJ.
-6. DOHA — REPORTED. Day 2 of the 24th Doha Forum, "Redefining Global
-   Trust": 6,750 participants from 126 countries; the Amir presented the
-   Forum Award to UN chief António Guterres; the Doha Declaration on the
-   Protection of Mediation in Armed Conflicts was adopted.
-   Sources: QNA / Gulf Times.
-7. UKRAINE — REPORTED. CIA director John Ratcliffe said Vladimir Putin is
-   unlikely to consider a Ukraine deal before spring; Russia is prepared
-   to fight through winter. Sources: The Guardian.
-8. FUJAIRAH — CONFIRMED. A tanker was hit by an unknown projectile 18
-   nautical miles east of Fujairah on Saturday and caught fire; the fire
-   was put out, crew safe. The India-flagged Desh Viraat was hit at the
-   Fujairah anchorage. Sources: UKMTO / AFP / Vanguard.
-9. ABU DHABI — TODAY. Isack Hadjar took his maiden F1 pole for tonight's
-   season finale at Yas Marina; champion Kimi Antonelli (427 pts) starts
-   beside him, Mercedes already constructors' champions.
-   Sources: Reuters / orthos.news.
-10. GENEVA — TODAY. Chess world championship game 10, Sunday 15:00 CET:
-    Gukesh, with White, must win — he trails Sindarov 5.5–3.5 after 9 of
-    14 games. Sources: Chess.com.
+5. INDIA — SCHEDULED. Seven states begin ratifying the Constitution
+   (132nd Amendment) Bill, 2026 from Monday 7 Dec; cleared Lok Sabha
+   1 Dec, Rajya Sabha 3 Dec; needs ratification by 14 of 28 state
+   legislatures; 33% women's reservation tied to delimitation
+   (Lok Sabha 543 → 850). Sources: Times of India via AsiaPost
+   (published 2026-12-06T05:35:32Z) / Pravda 06.12.2026.
+6. AUSTRALIA — CONFIRMED. South Australia hit 46°C on Sunday;
+   temperatures forecast above 40°C across mainland states on Sunday
+   6 Dec; bushfire risk spikes in the south-east.
+   Sources: The Guardian (6 Dec 06:33 UTC) / ABC News / Bureau of
+   Meteorology.
+7. CHINA / USA — REPORTED. Adm. Samuel Paparo, commander of US
+   Indo-Pacific Command, speaking at the Reagan National Defense Forum
+   in Simi Valley, California, on Saturday, called China's first-ever
+   test of a weapon fired from an orbital satellite "brazen" — "I was
+   surprised by the brazenness of China's employment of a weapon in
+   space." The test itself was in late October (Reuters exclusive
+   Friday): a projectile fired from an orbiting satellite to intercept
+   a missile launched from Earth; China tried to mask it with a
+   simultaneous surface-to-air launch. Reported Sunday 6 Dec in Asian
+   time zones: TBS News dated 06 December 2026 11:35 am; Aju Press
+   posted December 6, 2026 13:26; TradingView/Benzinga published
+   2026-12-06T04:37:35Z. Sources: Reuters / TBS News / Aju Press.
+8. TECH — CONFIRMED. Anthropic and OpenAI said in a joint statement
+   published Saturday 5 Dec that researchers at each company separately
+   found weaknesses in some of the cryptography protecting the internet
+   while testing unreleased AI models; the flaws sit in the underlying
+   mathematics, do not affect NIST's post-quantum standards, and are
+   "not an immediate threat to the public"; both labs reported the
+   findings to the US government and bring their own migration forward
+   to the first half of 2027. Reported Sunday 6 Dec: AP published
+   2026-12-06T09:05:03Z; Cointelegraph published 2026-12-06T07:40:00Z.
+   Sources: AP / Cointelegraph.
+9. INDIA–CANADA — REPORTED. Canada's international trade minister
+   Maninder Sidhu told the Times of India the India–Canada trade deal
+   is "very close" — six rounds of CEPA negotiations done, a few issues
+   still to work through; the pact would lift bilateral trade $30bn →
+   $70bn by 2030; PM Modi visits Toronto 11 Dec and Ottawa 12 Dec
+   (first bilateral visit since 2015). Interview published Sunday
+   (2026-12-05T20:21:07Z = 01:51 IST Sunday 6 Dec); officials speaking
+   Sunday 6 Dec (Tezzbuzz). Sources: Times of India / Newspop.
+10. ABU DHABI — TODAY. Isack Hadjar took his maiden F1 pole for tonight's
+    season finale at Yas Marina; champion Kimi Antonelli (427 pts) starts
+    beside him, Mercedes already constructors' champions.
+    Sources: Reuters / orthos.news.
 11. RIYADH / YEMEN — ONGOING. Saudi defences intercepted a Houthi ballistic
     missile aimed at Riyadh, the third straight night of attacks; the
     Saudi-led coalition struck sites in Sanaa and vowed a "decisive
     military response". Sources: Reuters / SPA.
-12. SPACE — CONFIRMED. ESA released half of Gaia's 11-year dataset: a map
-    of about 2 billion stars, with a trove of discoveries.
-    Sources: ESA via 6 Dec digest.
+12. UKRAINE — REPORTED. CIA director John Ratcliffe said Vladimir Putin is
+    unlikely to consider a Ukraine deal before spring; Russia is prepared
+    to fight through winter. Sources: The Guardian.
 
-## BRIEFS (21)
+## BRIEFS (21 — each carries a right-aligned source tag on the page)
 
 13. GAZA — IDF and Shin Bet said they killed two Hamas operatives — one
     in Khan Yunis, one a deputy Nukhba cell commander in Gaza City.
-    (6 Dec reports)
+    (6 Dec reports) [IDF]
 14. BEIRUT — Hezbollah protests: more than 80 security personnel hurt;
     Hezbollah vows to continue. (Israel National News via Apprised digest)
+    [INN]
 15. SYDNEY — Heatwave hit 41°C; airspace curbs around Bondi Beach run
-    today, 3–10:30 p.m. local. (6 Dec)
+    today, 3–10:30 p.m. local. (6 Dec) [ABC]
 16. INDIA — PM Modi attends the police chiefs' conference in Tirupati;
     KL Rahul named India's ODI vice-captain for the Sri Lanka series.
-    (6 Dec)
+    (6 Dec) [TOI]
 17. UNESCO — Henna recognised as Intangible Cultural Heritage, taking
-    India's total to 17. (6 Dec)
+    India's total to 17. (6 Dec) [UNESCO]
 18. BALI — Indonesia showcased a $194-billion investment pipeline at the
-    inaugural New Asia Forum. (6 Dec)
+    inaugural New Asia Forum. (6 Dec) [ANTARA]
 19. WASHINGTON — Trump gave a posthumous pardon to jazz icon Billie
-    Holiday for a 1947 narcotics conviction. (6 Dec digest)
+    Holiday for a 1947 narcotics conviction. (6 Dec digest) [AP]
 20. CRIMEA — CLAIM. Pro-Ukrainian partisans (Atesh) claim they cut power
     to a Russian military base in Perevalne, near Simferopol, overnight.
-    (Kyiv Independent, 6 Dec)
+    (Kyiv Independent, 6 Dec) [KI]
 21. DOHA — Iran's foreign minister Araghchi hinted at a possible shift in
     Iran's nuclear doctrine and defended the crackdown on last winter's
     protests, saying Iran would do so again if needed. (6 Dec reports)
+    [AJ]
 22. THE HAGUE — A witness told the ICC that ex-president Duterte
-    controlled Davao police amid the killings. (6 Dec digest)
-23. FOOTBALL — Chelsea beat 10-man Liverpool 3-0. (6 Dec digest)
+    controlled Davao police amid the killings. (6 Dec digest) [ICC]
+23. FOOTBALL — Chelsea beat 10-man Liverpool 3-0. (6 Dec digest) [BBC]
 24. US FOOTBALL — No. 10 Indiana beat No. 15 UCLA 31-21 to win the Big
-    Ten title and earn a playoff berth. (6 Dec)
+    Ten title and earn a playoff berth. (6 Dec) [ESPN]
 25. NEW YORK — Chef Liang Jie Cai, 42, died after a subway attack; a
     12-year-old was charged. A march for him was held in Brooklyn.
-    (6 Dec digest)
+    (6 Dec digest) [NYT]
 26. LOS ANGELES — Roscoe's House of Chicken and Waffles paused its
-    Southern California operations. (AP, 6 Dec)
+    Southern California operations. (AP, 6 Dec) [AP]
 27. NEW YORK — Pioneer Works apologised and cancelled its Press Play
     literary festival after a boycott over its sponsor. (6 Dec digest)
+    [NYT]
 28. PYONGYANG — Rodong Sinmun said Kim Jong Un's state visit to China was
     a historic step that strengthened strategic cooperation. (TASS, 6 Dec)
+    [TASS]
 29. WASHINGTON — CIA chief Ratcliffe said Iran will have no oil revenue by
     month's end and that Trump is exercising "strategic patience".
-    (NBC News via 6 Dec digest)
+    (NBC News via 6 Dec digest) [NBC]
 30. GAZA — Winter storms flooded Gaza's tent camps again this week.
-    (6 Dec digest)
-31. INDIA — NEW, verified 6 Dec ~16:20 WIB. Seven states begin ratifying
-    the Constitution (132nd Amendment) Bill, 2026 from Monday 7 Dec;
-    cleared Lok Sabha 1 Dec, Rajya Sabha 3 Dec; needs ratification by 14
-    of 28 state legislatures before the President's assent; ties a 33%
-    women's reservation to a delimitation expanding the Lok Sabha 543 →
-    850. Sources: Times of India via AsiaPost (published
-    2026-12-06T05:35:32Z) / Pravda 06.12.2026.
-32. AUSTRALIA — NEW, verified 6 Dec ~16:20 WIB. South Australia hit 46°C
-    on Sunday; temperatures forecast above 40°C across mainland states on
-    Sunday 6 Dec; bushfire risk spikes in the south-east. Sources: The
-    Guardian (6 Dec 06:33 UTC) / ABC News / Bureau of Meteorology.
-33. JAPAN — NEW, verified 6 Dec ~16:20 WIB. M4.6 earthquake, 103 km NNE
-    of Tatsugō, 2026-12-06 05:28 JST (20:28 UTC 5 Dec), depth 74 km; no
-    tsunami warning. Sunday 6 Dec in Japan time zone. Source: USGS.
+    (6 Dec digest) [AJ]
+31. F-16 — The Pentagon is probing whether friendly fire downed a US
+    F-16 near the Strait on Dec 4; the pilot ejected and was rescued by
+    an uncrewed drone boat. Cause still disputed.
+    Sources: Jerusalem Post citing CNN / NYT / WSJ. [JP]
+32. DOHA — Day 2 of the 24th Doha Forum, "Redefining Global Trust":
+    6,750 participants from 126 countries; the Amir presented the Forum
+    Award to UN chief António Guterres; the Doha Declaration on the
+    Protection of Mediation in Armed Conflicts was adopted.
+    Sources: QNA / Gulf Times. [QNA]
+33. JAPAN — M4.6 earthquake, 103 km NNE of Tatsugō, 2026-12-06 05:28 JST
+    (20:28 UTC 5 Dec), depth 74 km; no tsunami warning. Sunday 6 Dec in
+    Japan time zone. Source: USGS. [USGS]
+
+## VERIFICATION OF THE v4 GAP-5 CANDIDATES (searched 6 Dec ~17:20 WIB)
+
+- INDIA QUOTA (b) — VERIFIED Sunday 6 Dec (v3 research, see mid 5).
+  Promoted brief 31 → mid 5.
+- AUSTRALIA HEAT (c) — VERIFIED Sunday 6 Dec (v3 research, see mid 6).
+  Promoted brief 32 → mid 6.
+- CHINA SPACE-WEAPON TEST (d) — VERIFIED as Sunday news (see mid 7).
+  The test was late October; the NEWS is Adm. Paparo's Saturday
+  disclosure, reported Sunday 6 Dec in Asian time zones (TBS News
+  06 Dec 11:35 am; Aju Press 06 Dec 13:26; TradingView 06 Dec
+  04:37:35Z). Framed as the admiral's disclosure, never as a Sunday
+  test. Promoted to mid 7.
+- AI ENCRYPTION FLAWS (e) — VERIFIED as Sunday news (see mid 8).
+  Joint statement Saturday 5 Dec; reported Sunday 6 Dec (AP
+  2026-12-06T09:05:03Z; Cointelegraph 2026-12-06T07:40:00Z).
+  Promoted to mid 8.
+- MODI–OTTAWA (f) — VERIFIED Sunday 6 Dec (see mid 9). Times of India
+  interview published Sunday (01:51 IST 6 Dec); officials speaking
+  Sunday 6 Dec. Promoted to mid 9.
+- MACHADO CONVOY (a) — NOT INCLUDED. Attack happened SATURDAY 5 Dec,
+  first reported Saturday (Reuters, 5 Dec 18:00 CET; Al Jazeera;
+  EFE/SNTP). The Coromoto mass in Guanare was also Saturday (El Nuevo
+  Día: "se convirtió el sábado"; Machado's own X post dated 5 Dec
+  2026; interim president Delcy Rodríguez spoke "Saturday,
+  December 5"). One YouTube video description claims "arrived this
+  Sunday" — contradicted by Reuters, EFE, El Nuevo Día and Machado's
+  own dated post, so it does not count as a verified Sunday angle.
+  Named in the DATE CHECK instead, so the exclusion is visible.
+
+## DROPPED FROM v3 (no longer separate stories in v4)
+
+- FUJAIRAH TANKER — folded into hero 1's deck ("Desh Viraat hit off
+  Fujairah"); the incident is a Saturday hit reported 6 Dec, already
+  covered by lead 1's Hormuz beat.
+- CHESS GAME 10 — dropped entirely (a scheduled game, weakest mid;
+  the top entry drops it too). Its 14:00 timeline beat is replaced by
+  the 09:05 AI-flaws beat.
+- GAIA STARS — dropped entirely (a data-release story, lowest news
+  urgency; the top entry drops it too). Its 2bn number-strip cell is
+  replaced by the 46°C cell.
+- F-16 PROBE + DOHA FORUM — demoted from mids to briefs 31–32 (see
+  above); both stay on the page, just no longer pictured.
 
 ## DROPPED CANDIDATES (verified real, wrong day — not used)
 
-- VENEZUELA — Machado convoy attacked: the attack happened SATURDAY
-  5 Dec, first reported Saturday (Reuters, 5 Dec 18:00 CET; Al Jazeera).
-  Fails this page's Sunday rule, so not included.
+- VENEZUELA — Machado convoy attacked: see verification above (Sat 5 Dec).
 - NIGERIA — Plateau killings: attacks Thu–Fri 3–4 Dec, reported Saturday
   5 Dec (Reuters, Abuja Dec 5). Same reason, not included.
 
-## NUMBERS STRIP (human numbers first)
+## NUMBERS STRIP (6 — all verified Sunday)
 
 - 5 tankers ablaze, Iran claims
 - 49.0% Barrow leads Gambia count
 - 13 hurt, 23 displaced in Azores floods
 - 27–27 Yashar level with Likud
-- 2bn stars in ESA's Gaia map
+- 46°C South Australia hits 46°C
+- 7 states to ratify women's quota
 
-## TIMELINE (Sunday in UTC)
+## TIMELINE (Sunday in UTC — 6 beats, all verified Sunday times)
 
-- 03:00 — Gambia: Barrow 49.0%
-- 03:40 — Azores floods reported
+- 03:00 — Gambia: Barrow 49%
+- 03:40 — Azores floods hit
+- 05:35 — India quota: 7 states (Times of India published 05:35:32Z)
+- 09:05 — AI flaws revealed (AP published 09:05:03Z)
 - 13:00 — F1 finale lights out
-- 14:00 — Chess game 10
 - 21:59 — Eisenkot deadline
 
 ## EXCLUDED (other days — named in the DATE CHECK footer, NOT shown as news)
@@ -162,9 +230,11 @@ are named only in the EXCLUDED section / DATE CHECK.
 - Reko Diq mine attack, 8 hostages killed (Sat 5 Dec) — CNN / AP / Reuters
 - China Jikeng tunnel fire, 26 dead (Fri 4 Dec night) — Xinhua / CCTV / AFP
 - Sarov nuclear-centre fire, 5 killed (Fri 4 Dec) — Reuters / AP
+- Machado convoy stoned (Sat 5 Dec) — Reuters / EFE
 
 ## REGIONS (10+)
 
-Middle East (Hormuz, Israel, Gaza, Lebanon, Yemen, Doha, Fujairah),
-Europe (Azores/Portugal, Geneva), Africa (Gambia), Asia (India,
-Indonesia, Korea, Japan), North America (USA), Oceania (Australia), Space.
+Middle East (Hormuz, Israel, Gaza, Lebanon, Yemen, Doha),
+Europe (Azores/Portugal, Ukraine), Africa (Gambia), Asia (India,
+China, Indonesia, Korea, Japan), North America (USA, Canada),
+Oceania (Australia), Tech (AI encryption).
