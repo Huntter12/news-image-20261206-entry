@@ -1,25 +1,22 @@
-#!/usr/bin/env python3
-"""NI06 v4 entrypoint: copy entry.png beside this file to the output dir.
+"""NI06 v5 entrypoint (stdlib only).
 
-Standard library only. No network, no randomness, no time calls.
-Writes $MAKEFUN_OUTPUT_DIR/entry.png (default "out"), mode 0644.
+Copies the pre-rendered entry.png beside this file into
+$MAKEFUN_OUTPUT_DIR/entry.png (default "out"), mode 0644.
 """
 import os
 import shutil
-import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, "entry.png")
 
 
 def main():
-    outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "out")
-    os.makedirs(outdir, exist_ok=True)
-    src = os.path.join(HERE, "entry.png")
-    dst = os.path.join(outdir, "entry.png")
-    shutil.copyfile(src, dst)
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "out")
+    os.makedirs(out, exist_ok=True)
+    dst = os.path.join(out, "entry.png")
+    shutil.copyfile(SRC, dst)
     os.chmod(dst, 0o644)
-    print("wrote %s" % dst)
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

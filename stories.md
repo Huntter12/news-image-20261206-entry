@@ -1,13 +1,13 @@
-# Sunday 6 December 2026 — verified stories (v4)
+# Sunday 6 December 2026 — verified stories (v5)
 
 Researched 15:05–15:20 WIB (v2 pool) + 16:20 WIB (v3 additions) +
-~17:20 WIB (v4 gap-5 candidates), 6 Dec 2026. Every story below
-happened, was first reported, or is scheduled on Sunday 6 December
-2026 (in some time zone), by the named source; facts are as reported,
-claims are labelled CLAIM / as reported. Nothing here is invented.
-The three big stories of 4–5 December that led v1 (Fort Hood, Reko
-Diq, Fujian tunnel) are NOT news here — they are named only in the
-EXCLUDED section / DATE CHECK.
+~17:20 WIB (v4 gap-5 candidates) + ~18:05 WIB (v5 verification),
+6 Dec 2026. Every story below happened, was first reported, or is
+scheduled on Sunday 6 December 2026 (in some time zone), by the named
+source; facts are as reported, claims are labelled CLAIM / as reported.
+Nothing here is invented. The three big stories of 4–5 December that
+led v1 (Fort Hood, Reko Diq, Fujian tunnel) are NOT news here — they
+are named only in the EXCLUDED section / DATE CHECK.
 
 ## LEADS (4 — Sunday's four; each now carries a WHY IT MATTERS line)
 
@@ -42,7 +42,8 @@ EXCLUDED section / DATE CHECK.
    WHY IT MATTERS: a Barrow win means 15 years in power.
    Sources: The Alkamba Times (results table) / Wikipedia / Lone Star Post.
 
-## MID-CARDS (8, pictured; v4 changes — see VERIFICATION below)
+## MID-CARDS (8, pictured; v5 changes — Hezbollah promoted to mid 11,
+Riyadh demoted to brief 14; Machado re-checked and dropped a third time)
 
 5. INDIA — SCHEDULED. Seven states begin ratifying the Constitution
    (132nd Amendment) Bill, 2026 from Monday 7 Dec; cleared Lok Sabha
@@ -89,10 +90,16 @@ EXCLUDED section / DATE CHECK.
     season finale at Yas Marina; champion Kimi Antonelli (427 pts) starts
     beside him, Mercedes already constructors' champions.
     Sources: Reuters / orthos.news.
-11. RIYADH / YEMEN — ONGOING. Saudi defences intercepted a Houthi ballistic
-    missile aimed at Riyadh, the third straight night of attacks; the
-    Saudi-led coalition struck sites in Sanaa and vowed a "decisive
-    military response". Sources: Reuters / SPA.
+11. BEIRUT / LEBANON — REPORTED (v5: promoted from brief 14, replacing
+    Riyadh as a pictured mid). Hezbollah supporters blocked Beirut roads
+    for a fifth day — including the airport road — burning tyres and
+    throwing fireworks; more than 80 army and security personnel hurt
+    since the protests began Tuesday 1 Dec (PM Nawaf Salam, 6 Dec);
+    Hezbollah leader Naim Qassem spoke Saturday vowing more protests and
+    civil action over the cabinet's referral of the explosives-smuggling
+    case (13 accused) to the Judicial Council, the state-security court.
+    Protests ongoing through Sunday 6 Dec. Sources: Reuters (5 Dec) /
+    IANS (Beirut, 6 Dec) / NNA.
 12. UKRAINE — REPORTED. CIA director John Ratcliffe said Vladimir Putin is
     unlikely to consider a Ukraine deal before spring; Russia is prepared
     to fight through winter. Sources: The Guardian.
@@ -102,9 +109,10 @@ EXCLUDED section / DATE CHECK.
 13. GAZA — IDF and Shin Bet said they killed two Hamas operatives — one
     in Khan Yunis, one a deputy Nukhba cell commander in Gaza City.
     (6 Dec reports) [IDF]
-14. BEIRUT — Hezbollah protests: more than 80 security personnel hurt;
-    Hezbollah vows to continue. (Israel National News via Apprised digest)
-    [INN]
+14. RIYADH — Saudi defences intercepted a Houthi ballistic missile aimed
+    at Riyadh, the third straight night of attacks; the Saudi-led
+    coalition struck sites in Sanaa and vowed a "decisive military
+    response". (6 Dec reports) [Reuters]
 15. SYDNEY — Heatwave hit 41°C; airspace curbs around Bondi Beach run
     today, 3–10:30 p.m. local. (6 Dec) [ABC]
 16. INDIA — PM Modi attends the police chiefs' conference in Tirupati;
@@ -206,14 +214,16 @@ EXCLUDED section / DATE CHECK.
 - NIGERIA — Plateau killings: attacks Thu–Fri 3–4 Dec, reported Saturday
   5 Dec (Reuters, Abuja Dec 5). Same reason, not included.
 
-## NUMBERS STRIP (6 — all verified Sunday)
+## NUMBERS STRIP (6 — all verified Sunday; v5 corrections — see VERIFICATION)
 
 - 5 tankers ablaze, Iran claims
-- 49.0% Barrow leads Gambia count
-- 13 hurt, 23 displaced in Azores floods
 - 27–27 Yashar level with Likud
-- 46°C South Australia hits 46°C
 - 7 states to ratify women's quota
+- $45bn US munitions gap, Pentagon (Pentagon comptroller Jules Hurst,
+  Dec 5, Reagan National Defense Forum; reported Sunday 6 Dec)
+- 20 Indian sailors dead this year (India's UN ambassador P. Harish at
+  the UNSC, 3–4 Dec; 15 West Asia + 5 Black Sea, 2 missing)
+- 46°C South Australia hits 46°C
 
 ## TIMELINE (Sunday in UTC — 6 beats, all verified Sunday times)
 
@@ -231,6 +241,39 @@ EXCLUDED section / DATE CHECK.
 - China Jikeng tunnel fire, 26 dead (Fri 4 Dec night) — Xinhua / CCTV / AFP
 - Sarov nuclear-centre fire, 5 killed (Fri 4 Dec) — Reuters / AP
 - Machado convoy stoned (Sat 5 Dec) — Reuters / EFE
+- Waltz named press secretary (Fri 4 Dec) — Reuters / AP / USA Today / CNN
+- Bethlehem tree lit (Sat 5 Dec evening) — AP / NDTV
+- Man Utd bus blockade (Sat 5 Dec) — match vs Coventry delayed after ~80
+  fans blocked the team bus
+
+## VERIFICATION OF THE v5 CHANGES (searched 6 Dec ~18:05 WIB)
+
+- HEZBOLLAH BEIRUT PROTEST — VERIFIED as a Sunday 6-Dec event (see mid
+  11). Multi-day protest ongoing through Sunday: fifth day of roadblocks
+  (Reuters 5 Dec; IANS Beirut 6 Dec; ungated updated 6 Dec 05:11 CET).
+  Promoted brief 14 → mid 11.
+- MACHADO CONVOY — FAILS verification, third time (see mid 12 note).
+  Attack happened SATURDAY 5 Dec, first reported Saturday (Reuters Dec 5
+  18:00 CET; Al Jazeera; EFE/SNTP). Sunday-dated reports (Al Jazeera 6 Dec
+  05:48 UTC; Life News Agency 6 Dec 09:06 UTC) all report the Saturday
+  attack — Day-2 follow-up, not a Sunday event. No Sunday development
+  found. Putin mid 12 KEEPS its slot; Machado stays in the DATE CHECK.
+- "$58.3bn US munitions gap" (the #1 strip figure) — WRONG CURRENCY.
+  Verified: Pentagon comptroller Jules Hurst said Dec 5 the US military
+  needs US$45 BILLION extra for critical munitions (FY2026–27); S$58.31bn
+  is the Singapore-dollar conversion (Straits Times via redhot.sg; Times
+  Now World; leprivatebanker 5 Dec). v5 uses the correct US$45bn.
+- "19 Indian sailors dead since Feb" (the #1 strip figure) — STALE.
+  Verified current figure: 20 Indian seafarers killed in 2026 (15 West
+  Asia + 5 Black Sea, 2 missing), stated by India's UN ambassador
+  P. Harish at the UNSC open debate, 3–4 Dec (PTI via Hindu BusinessLine,
+  updated Dec 4 09:47; inshorts; kamumedya). v5 uses 20.
+- DATE-CHECK ADDITIONS — all VERIFIED: Waltz named press secretary Friday
+  4 Dec (Trump announced late Fri night; Reuters Dec 4, USA Today, CNN,
+  AP); Bethlehem tree lit Saturday 5 Dec evening, Manger Square (AP live;
+  NDTV; Catholic Sun); Man Utd bus blockade Saturday 5 Dec (match vs
+  Coventry delayed after ~80 fans blocked the team bus; blog aggregator
+  report — low-stakes exclusion item, also listed by #1).
 
 ## REGIONS (10+)
 
