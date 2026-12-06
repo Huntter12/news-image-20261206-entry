@@ -1,4 +1,12 @@
-# Sunday 6 December 2026 — verified stories (v3)
+# Sunday 6 December 2026 — verified stories (v7)
+
+Researched 15:05–15:20 WIB (v2 pool) + 16:20 WIB (v3 additions), 6 Dec
+2026. v7 = the v3 pool VERBATIM plus exactly two additions, both
+verified in the v6 build (~19:10 WIB): the numbers strip gains
+"0 of 9 nuclear powers at UN AI-arms talks" (AP / UN — none of the
+nine nuclear powers attended the UN talks), and the timeline gains
+the early Sunday beats 00:01 / 00:21 / 00:42. The Putin mid (7) is
+restored; Machado stays a DATE CHECK exclusion only (Saturday).
 
 Researched 15:05–15:20 WIB (v2 pool) + 16:20 WIB (v3 additions), 6 Dec
 2026. Every story below happened, was first reported, or is scheduled
@@ -147,9 +155,20 @@ are named only in the EXCLUDED section / DATE CHECK.
 - 13 hurt, 23 displaced in Azores floods
 - 27–27 Yashar level with Likud
 - 2bn stars in ESA's Gaia map
+- 0 of 9 nuclear powers at UN AI-arms talks — NEW in v7, verified
+  in the v6 build: AP wire (5 Dec, updated 6:34 AM GMT+7 Dec 5):
+  the 75 countries committed to abolishing nuclear weapons called
+  on all nuclear-armed states to keep weapons under human control;
+  the nine countries possessing or believed to possess nuclear
+  weapons — the United States, Russia, China, Britain, France, and
+  four others — none attended the UN talks. "0 of 9" is exact.
+  Sources: AP / UN.
 
 ## TIMELINE (Sunday in UTC)
 
+- 00:01 — IRGC tanker claim (NEW in v7, verified in v6)
+- 00:21 — Azores flood videos (NEW in v7, verified in v6)
+- 00:42 — Eisenkot +6 MKs (NEW in v7, verified in v6)
 - 03:00 — Gambia: Barrow 49.0%
 - 03:40 — Azores floods reported
 - 13:00 — F1 finale lights out

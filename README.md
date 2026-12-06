@@ -1,4 +1,4 @@
-# THE WORLD IN ONE DAY — Sunday 6 December 2026 (v3)
+# THE WORLD IN ONE DAY — Sunday 6 December 2026 (v7)
 
 [![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/c/news-image-20261206)
 [![rank](https://make.fun/badge/news-image-20261206/Huntter12/news-image-20261206-entry/rank.svg)](https://make.fun/c/news-image-20261206)
@@ -8,7 +8,7 @@ A one-day newspaper front page that sums up the verified world news of
 **Sunday 6 December 2026** in a single 1024×1024 image — built for the
 [make.fun competition "Sum up 6 December's world news in one image"](https://make.fun/c/news-image-20261206).
 
-## The day (v3 — WHY IT MATTERS heroes + bigger mids + map zoom)
+## The day (v7 — v3 restored + two verified Sunday additions)
 
 Four Sunday stories lead the page, all reported on the day, each with a
 WHY IT MATTERS line drawn from the story itself:
@@ -30,8 +30,10 @@ WHY IT MATTERS line drawn from the story itself:
 Eight more pictured stories in 2 rows of 4 (the F-16 friendly-fire probe,
 Doha Forum day 2, Ratcliffe on Ukraine, the Fujairah tanker hit, Hadjar's
 maiden F1 pole, chess game 10, the Riyadh missile intercept, Gaia's
-2-billion-star map), a five-moment timeline in UTC, a numbers strip led
-by the leads, a pin map with a MIDDLE EAST ZOOM inset, and 21 briefs —
+2-billion-star map), an eight-moment timeline in UTC (now opening with the
+00:01 / 00:21 / 00:42 Sunday beats), a numbers strip led by the leads (now
+with a sixth cell: 0 of 9 nuclear powers at the UN AI-arms talks), a pin
+map with a MIDDLE EAST ZOOM inset, and 21 briefs —
 **33 stories, 12 pictures**. Every card carries a status pill — CLAIM,
 REPORTED, CONFIRMED, COUNTING, ONGOING or TODAY — and the footer runs a
 DATE CHECK that names the big 4–5 December stories left out as NOT Sunday
